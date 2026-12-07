@@ -1,24 +1,25 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><link rel="canonical" href="https://groundtruthracing.com/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="description" content="Everyone watches the cars. We watch the tyres."><link rel="canonical" href="https://groundtruthracing.com/"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ground Truth Racing</title><style>
-:root{--bg:#fafaf8;--fg:#1a1a1a;--muted:#5c5c5c;--accent:#e34948}
-@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#ececec;--muted:#a3a3a3}}
+:root{--bg:#fafaf8;--fg:#1a1a1a;--muted:#5c5c5c;--accent:#c8102e;--btn:#c8102e}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#ececec;--muted:#a3a3a3;--accent:#e34948}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,sans-serif}
 main{max-width:680px;margin:0 auto;padding:40px 16px}
 h1{font-size:30px;line-height:1.2;margin:16px 0 8px}h2{font-size:20px;margin-top:32px}
 p,li{color:var(--fg)}.muted{color:var(--muted)}a{color:var(--accent)}
 img{width:96px;height:96px;border-radius:50%}
-nav a{margin-right:16px}
+nav a{display:inline-block;min-height:24px;margin-right:16px}
 code{word-break:break-all;background:rgba(127,127,127,.15);padding:2px 6px;border-radius:4px}
-button{font:inherit;padding:10px 18px;border-radius:8px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+button{font:inherit;padding:10px 18px;border-radius:8px;border:0;background:var(--btn);color:#fff;cursor:pointer}
 </style></head>
 <body><main>
 <nav><a href="">Ground Truth Racing</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
 
-<img src="logo.png" alt="Ground Truth Racing logo: the seven-color tyre compound rainbow on a sidewall">
+<img src="logo-192.png" width="96" height="96" alt="Ground Truth Racing logo: the seven-color tyre compound rainbow on a sidewall">
 <h1>Ground Truth Racing</h1>
 <p>Everyone watches the cars. We watch the tyres.</p>
-<p>Data cards and short videos on F1, F2 and Formula E: where lap time is really won, micro sector by micro sector, built from public timing and telemetry. For ex-karters, historic racers, and anyone who reads the timing screens.</p>
+<p class="muted">US readers may know tyres as tires.</p>
+<p>Data cards and short videos on F1, F2 and Formula E: where lap time is really won, micro sector by micro sector, built from public timing and telemetry.</p>
 <p>Find us as <strong>@groundtruthracing</strong> on Instagram, YouTube and X.</p>
 <h2>Race Weekend Brief</h2>
 <p>Before every race: the model's qualifying pick, where the lap is won at that track, the track specialists, and last year's tyre story. Written before the cars run, graded in public afterward. <a href="briefs/">Read the briefs</a>, and every call we have made, misses included, in the <a href="predictions/">prediction log</a>.</p>
@@ -34,4 +35,5 @@ fetch("links.json").then(r => r.json()).then(l => {
   if (l.report) document.getElementById("report").innerHTML = '<a href="' + l.report + '">Buy the report, $9</a>';
 }).catch(() => {});
 </script>
+<footer class="site-foot" style="margin-top:40px;padding-top:12px;border-top:1px solid currentColor;font-size:15px"><p>Questions or corrections: send a direct message to <a href="https://www.instagram.com/groundtruthracing/">@groundtruthracing on Instagram</a>.</p><p><a href="privacy/">Privacy</a> | <a href="terms/">Terms</a></p></footer>
 </main></body></html>
